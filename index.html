@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIptimum | Optimize Business with AI</title>
+    <meta name="description" content="AI-Powered Solutions for Business Transformation. Enterprise AI integration, automation, and data intelligence.">
+    <!-- OpenGraph -->
+    <meta property="og:title" content="AIptimum | Optimize Business with AI">
+    <meta property="og:description" content="AI-Powered Solutions for Business Transformation.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="https://lucide.dev/favicon.ico">
+    <link rel="stylesheet" href="/src/index.css">
+</head>
+<body class="bg-bg text-white">
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed top-0 w-full z-50 py-6 transition-all duration-300">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <a href="/" class="text-2xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
+                AIptimum
+            </a>
+            <div class="hidden md:flex space-x-8 items-center">
+                <a href="/" class="nav-link text-white">Home</a>
+                <a href="/about.html" class="nav-link">About</a>
+                <a href="/solutions.html" class="nav-link">Solutions</a>
+                <a href="/contact.html" class="nav-link">Contact</a>
+                <a href="/contact.html" class="btn-primary py-2 px-6 text-sm">Get Started</a>
+            </div>
+            <button id="menu-btn" class="md:hidden text-white">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-bg/95 backdrop-blur-lg absolute top-full left-0 w-full border-b border-white/10 py-6 px-6 flex flex-col space-y-4">
+            <a href="/" class="nav-link">Home</a>
+            <a href="/about.html" class="nav-link">About</a>
+            <a href="/solutions.html" class="nav-link">Solutions</a>
+            <a href="/contact.html" class="nav-link">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+        <canvas id="hero-canvas" class="absolute inset-0 pointer-events-none"></canvas>
+        <div class="hero-glow"></div>
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="max-w-3xl reveal">
+                <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6">
+                    Optimize Business <br>
+                    <span class="bg-gradient-to-r from-primary via-secondary to-accent bg-clip-text text-transparent">with AI</span>
+                </h1>
+                <p class="text-xl text-white/70 mb-10 leading-relaxed">
+                    AI-Powered Solutions for Business Transformation. We help enterprises integrate cutting-edge AI to automate workflows and unlock data intelligence.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="/contact.html" class="btn-primary text-center">Get Started</a>
+                    <a href="/solutions.html" class="btn-outline text-center">View Solutions</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-24 bg-white/[0.02]">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Our Core Solutions</h2>
+                <p class="text-white/60 max-w-2xl mx-auto">Empowering your business with specialized AI applications tailored for growth.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="glass-card p-8 reveal" style="transition-delay: 0.1s">
+                    <div class="w-12 h-12 bg-primary/20 rounded-lg flex items-center justify-center mb-6 text-primary">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">AI Automation</h3>
+                    <p class="text-white/60 leading-relaxed">Streamline repetitive tasks and optimize operational efficiency with intelligent robotic process automation.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="glass-card p-8 reveal" style="transition-delay: 0.2s">
+                    <div class="w-12 h-12 bg-secondary/20 rounded-lg flex items-center justify-center mb-6 text-secondary">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" x2="12" y1="22.08" y2="12"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Enterprise AI Integration</h3>
+                    <p class="text-white/60 leading-relaxed">Seamlessly connect LLMs and custom AI models into your existing enterprise infrastructure.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="glass-card p-8 reveal" style="transition-delay: 0.3s">
+                    <div class="w-12 h-12 bg-accent/20 rounded-lg flex items-center justify-center mb-6 text-accent">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" x2="18" y1="20" y2="10"/><line x1="12" x2="12" y1="20" y2="4"/><line x1="6" x2="6" y1="20" y2="14"/></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Data Intelligence</h3>
+                    <p class="text-white/60 leading-relaxed">Transform raw data into actionable insights using advanced predictive analytics and machine learning.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Stack -->
+    <section class="py-24">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-wrap justify-center gap-12 opacity-50 grayscale hover:grayscale-0 transition-all duration-500">
+                <span class="text-2xl font-bold">LLM</span>
+                <span class="text-2xl font-bold">Computer Vision</span>
+                <span class="text-2xl font-bold">AI Agents</span>
+                <span class="text-2xl font-bold">Data Platforms</span>
+                <span class="text-2xl font-bold">Neural Networks</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-24">
+        <div class="container mx-auto px-6">
+            <div class="glass-card p-12 md:p-20 text-center relative overflow-hidden reveal">
+                <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary via-secondary to-accent"></div>
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">Start Your AI Journey</h2>
+                <p class="text-xl text-white/70 mb-10 max-w-2xl mx-auto">
+                    Ready to transform your business? Join the AI revolution with AIptimum today.
+                </p>
+                <a href="/contact.html" class="btn-primary inline-block">Contact Us Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-white/10">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-2">
+                    <a href="/" class="text-2xl font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent mb-6 inline-block">
+                        AIptimum
+                    </a>
+                    <p class="text-white/50 max-w-sm">
+                        Leading the way in enterprise AI innovation. We build the future of intelligent business.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6">Product</h4>
+                    <ul class="space-y-4 text-white/50">
+                        <li><a href="/solutions.html" class="hover:text-white transition-colors">Solutions</a></li>
+                        <li><a href="/solutions.html" class="hover:text-white transition-colors">AI Agents</a></li>
+                        <li><a href="/solutions.html" class="hover:text-white transition-colors">Automation</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6">Company</h4>
+                    <ul class="space-y-4 text-white/50">
+                        <li><a href="/about.html" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="/contact.html" class="hover:text-white transition-colors">Contact</a></li>
+                        <li><a href="https://github.com" class="hover:text-white transition-colors">GitHub</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="flex flex-col md:flex-row justify-between items-center pt-12 border-t border-white/5 text-sm text-white/30">
+                <p>&copy; 2026 AIptimum. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
+
